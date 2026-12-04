@@ -1,2 +1,0 @@
-# Galeria-RVX
-Jsja
